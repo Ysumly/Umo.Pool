@@ -1,0 +1,11 @@
+{
+    "name": "com.umo.pool",
+    "version": "0.3.0",
+    "displayName": "Umo Object Pool",
+    "description": "对象池系统 — IPool<T> 统一接口、泛型池、GameObject 池、组件池。基于 com.umo.core 构建。",
+    "unity": "6000.0",
+    "keywords": ["pool", "object", "gameobject", "component"],
+    "dependencies": {
+        "com.umo.core": "0.3.0"
+    }
+}
